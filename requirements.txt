@@ -1,0 +1,7 @@
+# Fire Spotter dependencies (kept minimal for the scaffold stage).
+# Add data/modeling libraries here as features are implemented, e.g.:
+#   requests        # fetch public weather/environmental data
+#   pandas          # tabular data handling
+#   numpy           # numeric computation
+#   shapely         # geometry for risk mapping
+# For now the scaffold runs on the standard library only.
